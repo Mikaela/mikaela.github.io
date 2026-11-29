@@ -247,7 +247,7 @@ and I doubt this affects anything base image if there is anything.
 sudo fedora-third-party enable
 
 # Layer packages I need on top of the base image.
-sudo rpm-ostree install android-tools bat chromium cronie cronie-anacron duperemove f3 foot foot-terminfo gamescope git-lfs haveged iwd mangohud mosh mpv mpv-mpris mumble mumble-overlay mumble-plugins nodejs-corepack ncdu oidentd oxygen-cursor-themes plocate pre-commit rng-tools setroubleshoot sshguard symlinks syncthing terminus-fonts-console thunderbird tmux tor torbrowser-launcher torsocks unbound zsh
+sudo rpm-ostree install android-tools bat chromium cronie cronie-anacron duperemove f3 foot foot-terminfo gamescope git-lfs haveged iwd mangohud mosh mpv mpv-mpris mumble mumble-overlay mumble-plugins nodejs-corepack ncdu oidentd okular oxygen-cursor-themes plocate pre-commit rng-tools setroubleshoot sshguard symlinks syncthing terminus-fonts-console thunderbird tmux tor torbrowser-launcher torsocks unbound zsh
 
 # Enable automatic updates (check /etc/rpm-ostreed.conf for
 # AutomaticUpdatePolicy=stage (or apply for automatic reboots at probably
@@ -272,6 +272,12 @@ sudo systemctl --global enable foot-server.socket
 # understanding.)
 sudo flatpak uninstall --all --assumeno
 ```
+
+_**FINEID note:**_ You may have a horrible time with smartcards when the web
+browser is installed through flatpak/snap and Okular through flatpak won't be
+able to access `~/.mozilla/firefox/<randomString>.<ProfileName>` as PDF backend
+NSSDB and thus it will not validate FINEID signatures, so better to have it
+through `rpm-ostree` too.
 
 Consider also adding
 [RPMFusion through their OSTree instructions](https://rpmfusion.org/Howto/OSTree).
@@ -474,7 +480,7 @@ ln -nsfv $HOME/.var/app/com.valvesoftware.Steam/.steam $HOME/.steam
 #### General purpose
 
 ```bash
-sudo flatpak install --assumeyes flathub app.devsuite.Ptyxis com.calibre_ebook.calibre com.dropbox.Client com.github.tchx84.Flatseal com.github.wwmm.easyeffects com.nextcloud.desktopclient.nextcloud com.rafaelmardojai.Blanket de.haeckerfelix.Shortwave it.mijorus.gearlever me.kozec.syncthingtk org.fedoraproject.MediaWriter org.gnome.eog org.kde.elisa org.kde.kate org.kde.kcalc org.kde.kolourpaint org.kde.krdc org.pulseaudio.pavucontrol org.kde.kwrite org.kde.okular org.qbittorrent.qBittorrent org.torproject.torbrowser-launcher
+sudo flatpak install --assumeyes flathub app.devsuite.Ptyxis com.calibre_ebook.calibre com.dropbox.Client com.github.tchx84.Flatseal com.github.wwmm.easyeffects com.nextcloud.desktopclient.nextcloud com.rafaelmardojai.Blanket de.haeckerfelix.Shortwave it.mijorus.gearlever me.kozec.syncthingtk org.fedoraproject.MediaWriter org.gnome.eog org.kde.elisa org.kde.kate org.kde.kcalc org.kde.kolourpaint org.kde.krdc org.pulseaudio.pavucontrol org.kde.kwrite org.qbittorrent.qBittorrent org.torproject.torbrowser-launcher
 ```
 
 - Ptyxis reminds me of a Windows Terminal for Linux
@@ -508,7 +514,6 @@ sudo flatpak install --assumeyes flathub app.devsuite.Ptyxis com.calibre_ebook.c
 - pavucontrol is the volume manager and needs no introduction especially if one
   looks at it
 - kwrite is the KDE text editor
-- Okular is the KDE document viewer
 - qBittorrent just is the best way to download Linux images since the Fedora
   Media Writer doesn't use P2P and may be a burden for servers, while it does
   have the capacity to write any image and also restore the USB stick
