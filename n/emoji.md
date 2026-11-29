@@ -24,6 +24,7 @@ So to make something not an emoji, `U+FE0E` or `&#65038;` and to use emoji,
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 <em lang="fi">Automaattinen sisällysluettelo</em> / <em lang="en">Automatically generated Table of Contents</em>
 
+- [General purpose](#general-purpose)
 - [Motivational messages](#motivational-messages)
 - [aminda.eu](#amindaeu)
   - [friends](#friends)
@@ -35,6 +36,10 @@ So to make something not an emoji, `U+FE0E` or `&#65038;` and to use emoji,
 
 <!-- prettier-ignore-end -->
 <!-- editorconfig-checker-enable -->
+
+## General purpose
+
+- &#128712; CIRCLED INFORMATION SOURCE: `\360\237\233\210` `&#128712;`
 
 ## Motivational messages
 
