@@ -86,6 +86,9 @@ eurooppalaisesta ruokakulttuurista olevissa ravintoiloissa. Suosin vegaaniruokaa
 sen ollessa helposti saatavilla, vaikken olekaan täysin vegaani (syön mm.
 juustoa). En kuitenkaan halua nähdä kokonaisia kuolleita eläimiä lautasellani.
 
+Voin tarvita apua tilaamisessa. Jos mitenkään mahdollista, kysy minulta olisiko
+sinun parempi tilata puolestani. Maksan sinulle takaisin.
+
 ### Hätäyhteystiedot
 
 Puhelimeni kertovat hätäyhteystiedot seuraavasti:
@@ -163,6 +166,9 @@ I am happy to receive recommendations in making a decision on what to eat,
 especially in restaurant going further from European foods. I prefer vegan while
 it's more convenient, although I am not fully vegan (e.g. I eat cheese). However
 I don't want to seet whole dead creatures on my plate.
+
+I may need help ordering. If possible, please ask me if you could order for me.
+That may be very helpful and I will pay you back.
 
 ### In Case of Emergency (ICE) contacts
 
