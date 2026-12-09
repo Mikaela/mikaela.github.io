@@ -22,9 +22,11 @@ osoitteen.
 - [DuckDuckGo-haku](https://noai.duckduckgo.com)
 - [GMail -sähköposti](https://mail.google.com)
   [Google Kalenteri](https://calendar.google.com)
+- [Hightrust.ID -ohjeet](https://hightrust.id/helpcenter/hightrust-id-digilompakon-kayttoonoton-valmistelut/)
 - [HSL Reittiopas](https://reittiopas.hsl.fi/etusivu)
   [Junalähdöt](https://junalahdot.fi/junalahdot/main?lang=1)
 - [PeerTube -videohaku](https://sepiasearch.org)
+- [Wayback Machine](https://web.archive.org)
 
 _Nuolia oheisteksteineen voi klikkailla/koskettaa auki_
 
@@ -70,6 +72,6 @@ Googlen palvelut
 </summary>
 <p>Muistathan, ettei pankkitunnusta lähtökohtaisesti tule käyttää pankin ulkopuolella, jos mitenkään mahdollista. Mikäli tunnistauminen väittää, ettei varmennekortti, mobiilivarmenne tai Hightrust.id ole käytössä, kyseessä on huijaus.</p>
 <p><strong>Eikä näitä palveluita pitäisi käyttää muiden sivujen tai hakukoneiden kautta vaan mennä niihin kirjoittamalla osoite suoraan osoiteriville!</strong></p>
-- [Hightrust.ID -ohjeet](https://hightrust.id/helpcenter/hightrust-id-digilompakon-kayttoonoton-valmistelut/)
+- [Fingrid DataHub](https://oma.datahub.fi/)
 - [Kanta.fi](https://kansalainen.kanta.fi) [Maisa.fi](https://maisa.fi) [Suomi.fi](https://www.suomi.fi) [Vero.fi](https://omavero.vero.fi)
 - [Lauttiksen apteekki](https://app.treet.fi/pharmacy/lauttiksen-apteekki)
