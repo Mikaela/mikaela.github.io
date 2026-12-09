@@ -107,11 +107,6 @@ Puhelimeni kertovat hätäyhteystiedot seuraavasti:
     nupilla. Mikäli soitat kellolla, oikeasti ylempänä mainittu iPhone soittaa
     puhelun.
 
-<!--
-(TODO: haluaako kukaan Telegram/Signal/tjsp linkkinsä tälle sivulle, vaikka
-tänne voi päätyä ilman fyysistä vammaiskorttiakin.)
--->
-
 <div lang="en">
 
 ## English
@@ -188,11 +183,5 @@ My phones can inform you of my emergency contacts:
     upper switch) to the right and scroll down either with the knob or your
     finger in order to see the ICE contacts. If you dial a contact through the
     watch, the iPhone mentioned above will perform the dialing.
-
-<!--
-(TODO: ask around if anyone wants their Signal/Telegram similar link here even
-at the risk of this page being accessible even without the physical disability
-card.)
--->
 
 </div>
