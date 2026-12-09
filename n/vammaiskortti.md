@@ -1,6 +1,8 @@
 ---
 title: EU-vammaiskortti QR
-excerpt: Lisätietoja minusta vammaiskorttia varten.
+excerpt:
+  Eurooppalaisen vammaiskortin lisäohjeita QR-koodin takana. Additional
+  instructions of European disability card behind a QR code.
 layout: mini
 permalink: /n/vammaiskortti.html
 redirect_from:
