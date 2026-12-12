@@ -198,7 +198,7 @@ cp /home/linuxbrew/.linuxbrew/bin/brew /home/linuxbrew/.linuxbrew/bin/brew2
 # Credit: https://github.com/orgs/Homebrew/discussions/1282#discussioncomment-1281288
 sed -i 's/pwd\ \-P/pwd/g' /home/linuxbrew/.linuxbrew/bin/brew2
 # Use the modified copy instead of the original.
-brew2 install aircrack-ng bat bat-extras btop htop inxi llvm mtr neovim nmap node ntfy pipx pre-commit qrencode ripgrep ruby smartmontools uutils-{core,diff,find}utils weechat
+brew2 install aircrack-ng bat bat-extras btop htop inxi llvm mtr neovim nmap node ntfy pre-commit qrencode ripgrep ruby smartmontools uutils-{core,diff,find}utils weechat
 ```
 
 Additionally I have helpful tools for making this easier.
@@ -247,7 +247,7 @@ and I doubt this affects anything base image if there is anything.
 sudo fedora-third-party enable
 
 # Layer packages I need on top of the base image.
-sudo rpm-ostree install android-tools bat chromium cronie cronie-anacron duperemove f3 foot foot-terminfo gamescope git-lfs haveged iwd mangohud mosh mpv mpv-mpris mumble mumble-overlay mumble-plugins nodejs-corepack ncdu oidentd okular oxygen-cursor-themes plocate pre-commit rng-tools setroubleshoot sshguard symlinks syncthing terminus-fonts-console thunderbird tmux tor torbrowser-launcher torsocks unbound zsh
+sudo rpm-ostree install android-tools bat chromium cronie cronie-anacron duperemove f3 foot foot-terminfo fuse fuse-libs gamescope git-lfs haveged iwd mangohud mosh mpv mpv-mpris mumble mumble-overlay mumble-plugins nodejs-corepack ncdu oidentd okular oxygen-cursor-themes pipx plocate pre-commit rng-tools setroubleshoot sshguard symlinks syncthing terminus-fonts-console thunderbird tmux tor torbrowser-launcher torsocks unbound zsh
 
 # Enable automatic updates (check /etc/rpm-ostreed.conf for
 # AutomaticUpdatePolicy=stage (or apply for automatic reboots at probably
