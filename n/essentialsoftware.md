@@ -247,7 +247,7 @@ and I doubt this affects anything base image if there is anything.
 sudo fedora-third-party enable
 
 # Layer packages I need on top of the base image.
-sudo rpm-ostree install android-tools bat chromium cronie cronie-anacron duperemove f3 foot foot-terminfo fuse fuse-libs gamescope git-lfs haveged iwd mangohud mosh mpv mpv-mpris mumble mumble-overlay mumble-plugins nodejs-corepack ncdu oidentd okular oxygen-cursor-themes pipx plocate pre-commit rng-tools setroubleshoot sshguard symlinks syncthing terminus-fonts-console thunderbird tmux tor torbrowser-launcher torsocks unbound zsh
+sudo rpm-ostree install android-tools bat chromium cronie cronie-anacron duperemove f3 firejail foot foot-terminfo fuse fuse-libs gamescope git-lfs haveged iwd mangohud mosh mpv mpv-mpris mumble mumble-overlay mumble-plugins nodejs-corepack ncdu oidentd okular oxygen-cursor-themes pipx plocate pre-commit rng-tools setroubleshoot sshguard symlinks syncthing terminus-fonts-console thunderbird tmux tor torbrowser-launcher torsocks unbound zsh
 
 # Enable automatic updates (check /etc/rpm-ostreed.conf for
 # AutomaticUpdatePolicy=stage (or apply for automatic reboots at probably
