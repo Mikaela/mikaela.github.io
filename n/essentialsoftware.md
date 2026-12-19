@@ -480,7 +480,7 @@ ln -nsfv $HOME/.var/app/com.valvesoftware.Steam/.steam $HOME/.steam
 #### General purpose
 
 ```bash
-sudo flatpak install --assumeyes flathub app.devsuite.Ptyxis com.calibre_ebook.calibre com.dropbox.Client com.github.tchx84.Flatseal com.github.wwmm.easyeffects com.nextcloud.desktopclient.nextcloud com.rafaelmardojai.Blanket de.haeckerfelix.Shortwave it.mijorus.gearlever me.kozec.syncthingtk org.fedoraproject.MediaWriter org.gnome.eog org.kde.elisa org.kde.kate org.kde.kcalc org.kde.kolourpaint org.kde.krdc org.pulseaudio.pavucontrol org.kde.kwrite org.qbittorrent.qBittorrent org.torproject.torbrowser-launcher
+sudo flatpak install --assumeyes flathub app.devsuite.Ptyxis com.calibre_ebook.calibre com.dropbox.Client com.github.tchx84.Flatseal com.github.wwmm.easyeffects com.nextcloud.desktopclient.nextcloud com.rafaelmardojai.Blanket de.haeckerfelix.Shortwave it.mijorus.gearlever me.kozec.syncthingtk org.fedoraproject.MediaWriter org.gnome.eog org.gnome.gThumb org.kde.elisa org.kde.kate org.kde.kcalc org.kde.kolourpaint org.kde.krdc org.pulseaudio.pavucontrol org.kde.kwrite org.qbittorrent.qBittorrent org.torproject.torbrowser-launcher
 ```
 
 - Ptyxis reminds me of a Windows Terminal for Linux
@@ -502,6 +502,8 @@ sudo flatpak install --assumeyes flathub app.devsuite.Ptyxis com.calibre_ebook.c
 - Spread the love of Fedora Kinoite by having Fedora Imagewriter!
 - Eye of GNOME is GNOME picture viewer and if I cannot `eog image.png` I get
   confused
+- gThumb is another picture viewer and a nice feature is "View in OpenStreetMap"
+  right next to GPS coordinates
 - Elisa is the Fedora Kinoite shipped music player
 - Kate is my go-to text editor when I want a GUI (otherwise it's the rpm-ostree
   nvim) and if the flatpak didn't exist (and if I wouldn't likely be using nvim
